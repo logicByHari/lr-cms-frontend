@@ -79,6 +79,10 @@
   --sidebar-accent-foreground: oklch(0.216 0.006 56.043);
   --sidebar-border: oklch(0.923 0.003 48.717);
   --sidebar-ring: oklch(0.709 0.01 56.259);
+
+  /* custom constants */
+  --x-card-radius: 15px;
+  --x-card-padding: 15px;
 }
 
 .dark {
@@ -121,5 +125,17 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .auth-card {
+    border-radius: var(--x-card-radius);
+    border: 2px solid rgba(113, 113, 115, 0.784);
+    overflow: hidden;
+    padding: var(--x-card-padding);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
   }
 }
